@@ -1,5 +1,3 @@
-# **LINUX**
-
 ## **LINUX COMMANDS**
 
 1. ls: A command for listing the contents of a directory.
